@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: eod-end-of-days
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.mjs

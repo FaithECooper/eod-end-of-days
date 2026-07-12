@@ -1,0 +1,6 @@
+# local game state — saves, choice stats, unlocked endings stay on your machine
+data/*
+!data/.gitkeep
+
+node_modules/
+.DS_Store

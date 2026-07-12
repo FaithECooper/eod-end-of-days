@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EOD — End of Days</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="start">
+  <div class="memo">
+    <div class="memoHead">PINNACLE PARADIGM SOLUTIONS · INTEROFFICE MEMO</div>
+    <h1>EOD</h1>
+    <div class="tag">— END OF DAYS —</div>
+    <div class="blurb">The Bloom arrives Friday at 5:01 PM.<br>
+    One minute after close of business.<br>
+    Attendance at the Q3 Kickoff is still mandatory.</div>
+    <div class="nameRow">
+      <label for="playerName">Employee name:</label>
+      <input id="playerName" maxlength="20" placeholder="Riley" autocomplete="off">
+    </div>
+    <div class="btnRow">
+      <button class="primary" id="beginBtn">Clock In</button>
+      <button id="continueBtn" style="display:none;"></button>
+    </div>
+    <div id="menuGallery" class="dim"></div>
+    <div id="saveNote" class="dim"></div>
+    <div class="note-small">An original interactive story in five business days. Your choices — kindness, stress,
+    preparation, and who you spend your last week with — quietly decide who survives the apocalypse
+    and who joins it. Eleven endings. Three workplace romances. One communal spoon.</div>
+  </div>
+</div>
+
+<div id="app">
+  <div id="topbar">
+    <span class="brand">EOD</span>
+    <span id="hudDay" class="day"></span>
+    <span id="hudEta" class="eta"></span>
+    <span class="spacer"></span>
+    <span id="hudName" class="who"></span>
+    <button id="soundBtn" title="Mute">🔊</button>
+    <button id="gearBtn" title="Settings (Esc)">⚙</button>
+  </div>
+
+  <div id="stage">
+    <div id="portraitWrap">
+      <canvas id="portrait" width="120" height="120"></canvas>
+      <div><div id="portraitName"></div><div id="portraitRole"></div></div>
+    </div>
+    <div id="scenePanel">
+      <div id="sceneText" title="click or press Space to skip"></div>
+      <div id="choices"></div>
+    </div>
+    <div id="recap" style="display:none;"></div>
+  </div>
+
+  <div id="keysHint">1–9 choose &nbsp;·&nbsp; space skip &nbsp;·&nbsp; enter continue</div>
+
+  <div id="note" class="note"></div>
+
+  <div id="chapterCard" class="modal">
+    <div class="chCardInner">
+      <div id="chDay"></div>
+      <h2 id="chTitle"></h2>
+      <div id="chSub"></div>
+    </div>
+  </div>
+
+  <div id="endScreen" class="modal"><div class="box"></div></div>
+
+  <div id="settings" class="modal">
+    <div class="setBox">
+      <div class="setHead">SETTINGS <button id="settingsClose" title="Close">✕</button></div>
+
+      <div class="setSection">AUDIO</div>
+      <label class="setRow">Music <input type="range" id="sMusic" min="0" max="100"></label>
+      <label class="setRow">Effects <input type="range" id="sSfx" min="0" max="100"></label>
+      <label class="setRow">Office ambience <input type="range" id="sAmb" min="0" max="100"></label>
+      <label class="setRow check"><input type="checkbox" id="sVoice"> Character voice blips</label>
+      <div class="setNote">The entire score is generated live by the game — every note is synthesized, so the whole soundtrack is royalty-free by construction. Music adapts to each scene's mood and crossfades between them.</div>
+
+      <div class="setSection">TEXT SPEED</div>
+      <div class="setRow radios">
+        <label><input type="radio" name="speed" value="slow"> Slow</label>
+        <label><input type="radio" name="speed" value="normal"> Normal</label>
+        <label><input type="radio" name="speed" value="fast"> Fast</label>
+        <label><input type="radio" name="speed" value="instant"> Instant</label>
+      </div>
+
+      <div class="setSection">CONTROLS</div>
+      <div class="setNote controls">
+        <b>1–9</b> pick a choice · <b>Space</b> / click text — skip typewriter<br>
+        <b>Enter</b> continue · <b>Esc</b> settings · <b>🔊</b> quick mute
+      </div>
+
+      <div class="setSection">PROGRESS</div>
+      <div class="setNote">Your game saves automatically at every scene. ✓</div>
+      <div class="setBtns">
+        <button class="choice cont" id="saveQuitBtn">Save &amp; Quit to Menu</button>
+        <button class="choice" id="restartBtn">Restart the Week</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

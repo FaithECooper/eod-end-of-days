@@ -1,0 +1,11 @@
+{
+  "name": "eod-end-of-days",
+  "version": "1.0.0",
+  "description": "EOD — End of Days: an original choice-driven office romcom about the apocalypse arriving one minute after close of business. Zero assets, zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "license": "MIT"
+}
